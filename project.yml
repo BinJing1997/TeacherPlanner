@@ -1,0 +1,17 @@
+name: TeacherPlanner
+options:
+  deploymentTarget:
+    iOS: '17.0'
+targets:
+  TeacherPlanner:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.teacherplanner.local
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: 教师日程
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        TARGETED_DEVICE_FAMILY: 1
+        SWIFT_VERSION: '5.0'
